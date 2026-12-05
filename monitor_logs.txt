@@ -1,8 +1,135 @@
 --------------- CPU Usage ---------------------------
+top - 14:15:16 up  5:06,  2 users,  load average: 0.00, 0.00, 0.00
+Tasks: 120 total,   1 running, 119 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.5 us,  4.5 sy,  0.0 ni, 90.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :    908.6 total,    245.5 free,    334.9 used,    452.0 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.    573.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   25260  16112  10960 S   0.0   1.7   0:02.51 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_wo+
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     10 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     13 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     14 root      20   0       0      0      0 S   0.0   0.0   0:00.04 ksoftir+
+     15 root      20   0       0      0      0 I   0.0   0.0   0:00.25 rcu_sch+
+     16 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_exp+
+     17 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_exp+
+     18 root      rt   0       0      0      0 S   0.0   0.0   0:00.08 migrati+
+     19 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kprobe-+
+     20 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_in+
+     21 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0
+     22 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/1
+     23 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_in+
+     24 root      rt   0       0      0      0 S   0.0   0.0   0:00.05 migrati+
+     25 root      20   0       0      0      0 S   0.0   0.0   0:00.01 ksoftir+
+     27 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     28 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kdevtmp+
+     29 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     30 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     31 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     32 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kauditd
+     33 root       0 -20       0      0      0 S   0.0   0.0   0:00.36 pr/ttyS0
+     34 root      20   0       0      0      0 S   0.0   0.0   0:00.00 khungta+
+     36 root      20   0       0      0      0 S   0.0   0.0   0:00.00 oom_rea+
+     38 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     39 root      20   0       0      0      0 S   0.0   0.0   0:01.01 kcompac+
+     40 root      25   5       0      0      0 S   0.0   0.0   0:00.00 ksmd
+     41 root      39  19       0      0      0 S   0.0   0.0   0:00.00 khugepa+
+     42 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     43 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     44 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     45 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 irq/9-a+
+     47 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     48 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     49 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     50 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     51 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     52 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     53 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     54 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 watchdo+
+     55 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     56 root      20   0       0      0      0 S   0.0   0.0   0:00.11 kswapd0
+     57 root      20   0       0      0      0 S   0.0   0.0   0:00.00 ecryptf+
+     58 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     59 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     60 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     61 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     62 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     63 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     65 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     67 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     68 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     70 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     81 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     82 root      20   0       0      0      0 S   0.0   0.0   0:00.09 jbd2/nv+
+     83 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+    119 root       0 -20       0      0      0 I   0.0   0.0   0:00.01 kworker+
+    130 root      19  -1   50268  14576  13152 S   0.0   1.6   0:00.47 systemd+
+    153 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+    154 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+    178 root     -11   0  279212   8872   6800 S   0.0   1.0   0:01.42 multipa+
+    184 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+    196 systemd+  20   0   22320  14092  11536 S   0.0   1.5   0:00.14 systemd+
+    201 root      20   0   39384  13676   8864 S   0.0   1.5   0:00.41 systemd+
+    202 root      -2   0       0      0      0 S   0.0   0.0   0:00.00 psimon
+    255 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+    257 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+    290 root      20   0       0      0      0 S   0.0   0.0   0:00.00 jbd2/nv+
+    291 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+    392 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+    577 systemd+  20   0   24680  12288  10696 S   0.0   1.3   0:00.13 systemd+
+    649 root      20   0    2824   2024   1880 S   0.0   0.2   0:00.00 acpid
+    650 root      20   0    2908   2012   1892 S   0.0   0.2   0:00.03 chronyd+
+    651 message+  20   0    8904   5292   4252 S   0.0   0.6   0:00.29 dbus-da+
+    657 root      20   0   80796   3804   3512 S   0.0   0.4   0:00.52 irqbala+
+    660 root      20   0   46832  29644  14492 S   0.0   3.2   0:00.21 network+
+    662 polkitd   20   0  381844   9952   7336 S   0.0   1.1   0:00.50 polkitd
+    665 root      20   0 2103248  44292  29448 S   0.0   4.8   0:01.24 snapd
+    668 root      20   0   18256   9216   7872 S   0.0   1.0   0:00.15 systemd+
+    669 root      20   0  543288  14896  12464 S   0.0   1.6   0:00.42 udisksd
+    700 root      20   0   10720   7612   6436 S   0.0   0.8   0:00.06 sshd
+    717 root      20   0    7488   3004   2760 S   0.0   0.3   0:00.11 cron
+    749 root      20   0    8280   2680   2488 S   0.0   0.3   0:00.00 agetty
+    754 _chrony   20   0   23452  10536   6572 S   0.0   1.1   0:00.38 chronyd
+    756 root      20   0  126236  32060  17440 S   0.0   3.4   0:00.18 unatten+
+    768 root      20   0    8236   2548   2360 S   0.0   0.3   0:00.01 agetty
+    769 _chrony   20   0   11936   2416   1776 S   0.0   0.3   0:00.00 chronyd
+    819 root      20   0  391092  13312  11352 S   0.0   1.4   0:00.09 ModemMa+
+    835 syslog    20   0  220304   5720   4144 S   0.0   0.6   0:00.09 rsyslogd
+   1033 root      -2   0       0      0      0 S   0.0   0.0   0:00.00 psimon
+   1035 root      20   0 1832820  20900  11968 S   0.0   2.2   0:01.29 amazon-+
+   2255 root      20   0  503084  48056  40180 S   0.0   5.2   0:02.19 fwupd
+   2736 root      20   0       0      0      0 I   0.0   0.0   0:00.85 kworker+
+   2770 root      20   0       0      0      0 I   0.0   0.0   0:00.51 kworker+
+   2771 root      20   0       0      0      0 I   0.0   0.0   0:00.81 kworker+
+   2845 root      20   0   18128  11832   9788 S   0.0   1.3   0:00.00 sshd-se+
+   2850 ubuntu    20   0   22244  12828  10484 S   0.0   1.4   0:00.11 systemd
+   2853 ubuntu    20   0   22772   4272   2256 S   0.0   0.5   0:00.00 (sd-pam)
+   2888 root      20   0   18128  11932   9888 S   0.0   1.3   0:00.01 sshd-se+
+   2970 ubuntu    20   0   19284   9408   6296 S   0.0   1.0   0:03.79 sshd-se+
+   2971 ubuntu    20   0    9280   5444   3768 S   0.0   0.6   0:00.18 bash
+   3044 ubuntu    20   0   18424   7732   5404 S   0.0   0.8   0:00.00 sshd-se+
+   3045 ubuntu    20   0    2852   2192   2040 S   0.0   0.2   0:00.00 sftp-se+
+   3063 root      20   0       0      0      0 I   0.0   0.0   0:00.32 kworker+
+   3272 root      20   0       0      0      0 I   0.0   0.0   0:00.00 kworker+
+   3322 root      20   0       0      0      0 I   0.0   0.0   0:00.00 kworker+
+   3323 root      20   0       0      0      0 I   0.0   0.0   0:00.05 kworker+
+   3387 root      20   0       0      0      0 I   0.0   0.0   0:00.00 kworker+
+   3388 root      20   0       0      0      0 I   0.0   0.0   0:00.00 kworker+
+   3421 root      20   0       0      0      0 I   0.0   0.0   0:00.00 kworker+
+   3422 root      20   0       0      0      0 I   0.0   0.0   0:00.00 kworker+
+   3433 ubuntu    20   0    7960   3636   3360 S   0.0   0.4   0:00.00 monitor+
+   3434 ubuntu    20   0   10964   5276   3228 R   0.0   0.6   0:00.00 top
 ---------------------END------------------------------
 ---------------- Memory Usage ----------------------
                total        used        free      shared  buff/cache   available
-Mem:           908Mi       334Mi       246Mi       2.7Mi       451Mi       574Mi
+Mem:           908Mi       334Mi       245Mi       2.7Mi       452Mi       573Mi
 Swap:             0B          0B          0B
 ---------------------END----------------------------
 -------------------- Disk Usage----------------------
